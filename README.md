@@ -100,3 +100,5 @@ If the work lands and tests pass, AI-01 and SEC-03 should be rescored to 2 x 5 =
 - Scores are judgment calls on a 1 to 5 scale, not measured probabilities. A next step would be to estimate the top three risks in dollars.
 - A real assessment would add interviews, evidence checks and system testing.
 - Framework references are for illustration and should be checked against the current standards.
+
+Product and company names belong to their owners. This project isn't affiliated with or endorsed by them.
